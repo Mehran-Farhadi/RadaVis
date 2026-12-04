@@ -56,7 +56,6 @@ high-error predictions.
 
 **Our Pair — Phase II Analysis**
 
-- [Scientific Report](reports/phase2/human_only/Phase_II_Report.md)
 - [Python Analysis Scripts](notebooks/phase2/human_only/)
 - [All Phase II Results](results/phase2/human_only/)
 - [Per-frame XAI Metrics (CSV)](results/phase2/human_only/10_xai_group_metrics.csv)
