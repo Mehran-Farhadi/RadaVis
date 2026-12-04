@@ -46,10 +46,42 @@ The Human-only pair independently analyzed the same model using multiple robot s
 - [Human-only Analysis Notebook](notebooks/phase1/human_only/RadaVis_Phase1_Human_Only.ipynb)
 
 ### Phase II — Explainable AI
+In Phase II, our pair investigated the internal behavior of the
+Radarize Translation ResNet18 model using two XAI techniques:
+Integrated Gradients and Occlusion Sensitivity.
 
-- [Phase II Notebooks](notebooks/phase2/)
+We analyzed 12 velocity-matched pairs (24 frames) from the
+`bot_beckman_5thfloor_1` sequence to compare low-error and
+high-error predictions.
 
-Phase II results and documentation will be linked here as they become available.
+**Our Pair — Phase II Analysis**
+
+- [Scientific Report](reports/phase2/human_only/Phase_II_Report.md)
+- [Python Analysis Scripts](notebooks/phase2/human_only/)
+- [All Phase II Results](results/phase2/human_only/)
+- [Per-frame XAI Metrics (CSV)](results/phase2/human_only/10_xai_group_metrics.csv)
+
+**Main Visualizations**
+
+| Visualization | Description | Result |
+|---|---|---|
+| 01 — Integrated Gradients | Spatial attribution patterns across 12 matched pairs | [Open PNG](results/phase2/human_only/04_ig_group_comparison.png) |
+| 02 — Occlusion Sensitivity | Effect of masking radar input regions | [Open PNG](results/phase2/human_only/06_occlusion_pilot.png) |
+| 03 — XAI Method Comparison | Spatial comparison of IG and Occlusion | [Open PNG](results/phase2/human_only/08_ig_vs_occlusion.png) |
+| 04 — Group XAI Comparison | Method agreement across high-error and low-error samples | [Open PNG](results/phase2/human_only/10_xai_group_comparison.png) |
+| 05 — Robustness Analysis | Pearson, Spearman, and Top-20% overlap | [Open PNG](results/phase2/human_only/12_xai_robustness_labeled.png) |
+
+**Key Finding**
+
+Integrated Gradients and Occlusion Sensitivity show different
+levels of spatial agreement depending on the input channel and
+the evaluation metric.
+
+Signed Pearson agreement is higher in `radar_de`, whereas the
+overlap of the most influential regions is higher in `radar_d`.
+
+These findings are descriptive and limited to the selected
+frames from one radar sequence.
 
 ### How to View the HTML Visualizations
 
