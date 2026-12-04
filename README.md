@@ -37,7 +37,7 @@ Our pair investigated the Radarize Translation ResNet18 model on the held-out `b
 - [Translation Inference](src/run_translation_inference.py)
 
 **AI documentation:**
-- [AI Interaction Log](reports/phase1/ai_logs/AI_Interaction_Log.md)
+- [AI Interaction Log](ai-interactions/phase1/AI_Interaction_Log.md)
 
 ### Phase I — Human-only Pair
 
@@ -173,7 +173,7 @@ Significant AI interactions are documented, including the prompts, AI suggestion
 
 **AI interaction log:**
 
-`reports/phase1/ai_logs/AI_Interaction_Log.md`
+`ai-interactions/phase1/AI_Interaction_Log.md`
 
 AI-generated results are not accepted automatically. We verify relevant outputs against source code, actual prediction files, and independently executed calculations.
 
@@ -828,7 +828,7 @@ The final work should connect the model behaviors investigated in Phase I to the
 
 Significant Claude interactions, accepted and rejected suggestions, independent checks, technical problems, and reflections are recorded in:
 
-`reports/phase1/ai_logs/AI_Interaction_Log.md`
+`ai-interactions/phase1/AI_Interaction_Log.md`
 
 This documentation distinguishes AI-generated suggestions from human verification and final research decisions.
 
