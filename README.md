@@ -16,6 +16,57 @@ The project combines black-box model analysis, interactive visualization, and Ex
 
 ---
 
+## Quick Navigation — Project Deliverables
+
+This section provides direct access to the code, visualizations, and documentation for both project pairs.
+
+### Phase I — AI-aided Pair
+
+Our pair investigated the Radarize Translation ResNet18 model on the held-out `bot_beckman_5thfloor_1` sequence (1,798 frames).
+
+| Visualization | Source Notebook | Interactive Result |
+|---|---|---|
+| 01 — Velocity Time Series | [Notebook 01](notebooks/phase1/01_velocity_timeseries.ipynb) | [Open HTML file](results/phase1/main_0/bot_beckman_5thfloor_1_timeseries.html) |
+| 02 — Error vs. Speed | [Notebook 02](notebooks/phase1/02_error_vs_speed.ipynb) | [Open HTML file](results/phase1/main_0/bot_beckman_5thfloor_1_error_vs_speed.html) |
+| 03 — Radar Input & Error Explorer | [Notebook 03](notebooks/phase1/03_radar_error_explorer.ipynb) | [Open HTML file](results/phase1/main_0/bot_beckman_5thfloor_1_radar_error_explorer.html) |
+
+**Presentation figure:** [Radar Comparison PNG](results/phase1/main_0/bot_beckman_5thfloor_1_radar_comparison.png)
+
+**Model pipeline:**
+- [Radar Preprocessing](src/prepare_translation_npz.py)
+- [Translation Inference](src/run_translation_inference.py)
+
+**AI documentation:**
+- [AI Interaction Log](reports/phase1/ai_logs/AI_Interaction_Log.md)
+
+### Phase I — Human-only Pair
+
+The Human-only pair independently analyzed the same model using multiple robot sequences.
+
+- [Human-only Analysis Notebook](notebooks/phase1/human_only/RadaVis_Phase1_Human_Only.ipynb)
+
+### Phase II — Explainable AI
+
+- [Phase II Notebooks](notebooks/phase2/)
+
+Phase II results and documentation will be linked here as they become available.
+
+### How to View the HTML Visualizations
+
+GitHub displays HTML files as source code, not as interactive charts.
+
+Download the HTML file and open it locally in Chrome.
+
+The Radar Input & Error Explorer has been tested offline. The other two visualizations may require internet access.
+
+### Team Information
+
+- [Team Information](team-info.json)
+- [Workload Distribution](workload.json)
+
+---
+
+
 ## 1. Project Overview
 
 ### 1.1 Background
@@ -85,7 +136,7 @@ The objectives are to:
 
 The emphasis is on understanding model behavior through visualization, rather than reporting only aggregate accuracy metrics.
 
-**Current progress:** Two interactive visualizations have been implemented and independently checked using one held-out robot sequence.
+Three interactive visualizations have been implemented and verified for the Phase I AI-aided analysis.
 
 ### 2.2 Phase II — What Did the Model Learn?
 
