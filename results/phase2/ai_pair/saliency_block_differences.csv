@@ -1,0 +1,121 @@
+output,metric,block,delta_pp
+vx,radar_de share,1,-0.7502169837773588
+vx,radar_de share,4,-2.459290004845137
+vx,radar_de share,5,-2.0786387112514504
+vx,radar_de share,6,0.7772760753853021
+vx,radar_de share,7,-0.2431428656008947
+vx,radar_de share,8,-1.153445466791247
+vx,radar_de share,9,0.25108469114102405
+vx,radar_de share,12,-1.559494575193888
+vx,radar_de share,15,0.10516003380837446
+vx,radar_de share,17,-0.5747805494030445
+vx,radar_de share,18,-0.3189797106570573
+vx,radar_de share,20,0.8793457572441952
+vx,radar_de share,21,0.0552611566634198
+vx,radar_de share,22,-0.26080679572755017
+vx,radar_de share,23,0.21135076862106672
+vx,radar_de share,24,0.7787209356902238
+vx,radar_de share,25,-1.5759436270315703
+vx,radar_de share,27,-0.015066350855008181
+vx,radar_de share,28,-0.06735564832673428
+vx,radar_de share,29,-0.7371999934393756
+vx,Top 10% in radar_d,1,-2.0707319398037995
+vx,Top 10% in radar_d,4,6.144774417876242
+vx,Top 10% in radar_d,5,-0.12153374702318587
+vx,Top 10% in radar_d,6,6.182388610669655
+vx,Top 10% in radar_d,7,0.5978889168581318
+vx,Top 10% in radar_d,8,0.42084211332899457
+vx,Top 10% in radar_d,9,-1.156180220738083
+vx,Top 10% in radar_d,12,4.03958589036516
+vx,Top 10% in radar_d,15,-2.578126269390701
+vx,Top 10% in radar_d,17,3.009312529359434
+vx,Top 10% in radar_d,18,-5.882140941095596
+vx,Top 10% in radar_d,20,-1.218981905407425
+vx,Top 10% in radar_d,21,0.9886887002973381
+vx,Top 10% in radar_d,22,-0.29032032336008307
+vx,Top 10% in radar_d,23,1.8297790893060366
+vx,Top 10% in radar_d,24,-1.7569685696881834
+vx,Top 10% in radar_d,25,-0.7979638900995241
+vx,Top 10% in radar_d,27,-5.159216487404773
+vx,Top 10% in radar_d,28,-2.831354828741761
+vx,Top 10% in radar_d,29,-4.6581217759671105
+vx,Top 10% in radar_de,1,-2.545983973269268
+vx,Top 10% in radar_de,4,3.855744899024579
+vx,Top 10% in radar_de,5,-1.8207645944501607
+vx,Top 10% in radar_de,6,5.594064484608637
+vx,Top 10% in radar_de,7,0.5069034352115906
+vx,Top 10% in radar_de,8,-1.5578471174728605
+vx,Top 10% in radar_de,9,-0.9390857727640523
+vx,Top 10% in radar_de,12,4.425269034571365
+vx,Top 10% in radar_de,15,-1.1910506616135166
+vx,Top 10% in radar_de,17,2.7181789610288405
+vx,Top 10% in radar_de,18,-4.963605732988242
+vx,Top 10% in radar_de,20,-1.822417995014682
+vx,Top 10% in radar_de,21,0.9922852749443862
+vx,Top 10% in radar_de,22,0.11130854957653824
+vx,Top 10% in radar_de,23,2.3963887730965894
+vx,Top 10% in radar_de,24,1.3835388269658253
+vx,Top 10% in radar_de,25,-1.2757405154420418
+vx,Top 10% in radar_de,27,-3.81941735041028
+vx,Top 10% in radar_de,28,-3.390859265607375
+vx,Top 10% in radar_de,29,-4.853899287859861
+vy,radar_de share,1,-1.0912094175052545
+vy,radar_de share,4,-2.952180066640757
+vy,radar_de share,5,0.17376252843490647
+vy,radar_de share,6,0.46960861547724875
+vy,radar_de share,7,1.3316316652831048
+vy,radar_de share,8,-0.6467486941740788
+vy,radar_de share,9,0.15308394492730315
+vy,radar_de share,12,-1.4611265641802547
+vy,radar_de share,15,1.1396383502301575
+vy,radar_de share,17,-1.1125575197937039
+vy,radar_de share,18,-0.48463519528893784
+vy,radar_de share,20,-0.5592467909474763
+vy,radar_de share,21,-0.18726275021890615
+vy,radar_de share,22,-0.5305142211000096
+vy,radar_de share,23,-1.0326088607147952
+vy,radar_de share,24,-0.4568507191108253
+vy,radar_de share,25,-1.286765841456166
+vy,radar_de share,27,-0.34779430947715895
+vy,radar_de share,28,0.1582337790239355
+vy,radar_de share,29,-0.17016933548865865
+vy,Top 10% in radar_d,1,-0.3574195094541537
+vy,Top 10% in radar_d,4,3.715460699154775
+vy,Top 10% in radar_d,5,-2.1265694927439824
+vy,Top 10% in radar_d,6,2.823501461678134
+vy,Top 10% in radar_d,7,-0.6998251116221113
+vy,Top 10% in radar_d,8,0.08981957756189729
+vy,Top 10% in radar_d,9,-3.5605688527858383
+vy,Top 10% in radar_d,12,0.3605320496213835
+vy,Top 10% in radar_d,15,-2.2212030359147192
+vy,Top 10% in radar_d,17,0.7764122287127755
+vy,Top 10% in radar_d,18,-2.972673512775156
+vy,Top 10% in radar_d,20,1.6223256662483792
+vy,Top 10% in radar_d,21,1.2463973090055092
+vy,Top 10% in radar_d,22,-0.7600483872455754
+vy,Top 10% in radar_d,23,-0.6865233629297052
+vy,Top 10% in radar_d,24,-2.5589733571482896
+vy,Top 10% in radar_d,25,1.3657210146655139
+vy,Top 10% in radar_d,27,-1.9361373613251054
+vy,Top 10% in radar_d,28,-0.8514083446716091
+vy,Top 10% in radar_d,29,-6.096060928295692
+vy,Top 10% in radar_de,1,-0.8305547132200412
+vy,Top 10% in radar_de,4,3.8737009431942155
+vy,Top 10% in radar_de,5,-2.4178785565401455
+vy,Top 10% in radar_de,6,1.4117946847926746
+vy,Top 10% in radar_de,7,-0.2927955777298408
+vy,Top 10% in radar_de,8,-0.4661414322887012
+vy,Top 10% in radar_de,9,-3.3646793229636778
+vy,Top 10% in radar_de,12,0.3516582950955609
+vy,Top 10% in radar_de,15,-2.7210635656747186
+vy,Top 10% in radar_de,17,1.2473509686817366
+vy,Top 10% in radar_de,18,-2.2002882628496607
+vy,Top 10% in radar_de,20,0.8517727710618388
+vy,Top 10% in radar_de,21,2.4047210050576595
+vy,Top 10% in radar_de,22,-0.5497187371240955
+vy,Top 10% in radar_de,23,1.1082362150893559
+vy,Top 10% in radar_de,24,-0.4539560258610962
+vy,Top 10% in radar_de,25,0.8265112334428508
+vy,Top 10% in radar_de,27,-0.9341793856158986
+vy,Top 10% in radar_de,28,-0.18400111223419913
+vy,Top 10% in radar_de,29,-3.8888621584276564

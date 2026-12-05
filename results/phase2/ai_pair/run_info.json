@@ -1,0 +1,64 @@
+{
+  "run_id": "20261126T114205_502084Z",
+  "sequence": "bot_beckman_5thfloor_1",
+  "checkpoint": "main_0",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "matplotlib": "3.10.0"
+  },
+  "device": "cuda",
+  "batch_size": 32,
+  "gpu_name": "Tesla T4",
+  "sources": {
+    "checkpoints/transnet18_main_0.pth": "b4a5edf95a347d9f08a4e10d046365f0d071a0323efae7a1e0b07f305c734605",
+    "data/bot_beckman_5thfloor_1.npz": "8944842785de7644e085bca887c3892f579d757dd9635456d72e2017b317b510",
+    "results/main_0/bot_beckman_5thfloor_1.npz": "3ee458f86ae47b07c77ddd95eda4f54453776c14cd8464febca91f5d2fab54fb"
+  },
+  "frames": 1798,
+  "input_shape": [
+    1798,
+    2,
+    60,
+    181
+  ],
+  "input_channels": [
+    "radar_d",
+    "radar_de"
+  ],
+  "output_order": [
+    "vx",
+    "vy"
+  ],
+  "layers": {
+    "layer1": 64,
+    "layer3": 256,
+    "avgpool": 512
+  },
+  "suspect_frames_inclusive": [
+    546,
+    559
+  ],
+  "prediction_agreement_atol": 0.0001,
+  "prediction_agreement_rtol": 0.0001,
+  "archived_pairs_agree": true,
+  "speed_bin_m_s": 0.05,
+  "min_speed_bin_n": 20,
+  "error_quantiles": [
+    0.25,
+    0.75
+  ],
+  "match_speed_caliper_m_s": 0.01,
+  "match_ref_vy_caliper_m_s": 0.025,
+  "min_pair_gap_frames": 3,
+  "main_block_frames": 60,
+  "wider_block_frames": 120,
+  "n_neighbors": 5,
+  "neighbor_min_gap_frames": 60,
+  "neighbor_ref_vx_caliper_m_s": 0.025,
+  "signed_error_dead_zone_m_s": 0.01
+}
